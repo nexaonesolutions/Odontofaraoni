@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Odontologia Faraoni em Sarandi - PR. Referência em implantes dentários, ortodontia, alinhadores invisíveis, lentes de contato e harmonização facial. Agende sua consulta online.">
+    <meta name="keywords" content="dentista sarandi, implantes dentarios sarandi, ortodontia sarandi, lentes de contato dental, clareamento dental sarandi, harmonizacao facial sarandi, odontologia faraoni">
+    <meta name="author" content="Odontologia Faraoni">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.odontologiafaraoni.com.br/">
+    <meta property="og:title" content="Odontologia Faraoni | Implantes e Estética Dental em Sarandi">
+    <meta property="og:description" content="Referência em reabilitação oral e estética facial. Tecnologia de ponta, atendimento humanizado e ambiente exclusivo em Sarandi - PR.">
+    <meta property="og:image" content="./assets/img/hero_clinic.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <title>Odontologia Faraoni | Implantes, Estética e Ortodontia em Sarandi - PR</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <a href="#hero" class="logo" id="logo-link">
+                <span class="logo-bold">FARAONI</span>
+                <span class="logo-sub">ODONTOLOGIA</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#especialidades" class="nav-link">Tratamentos</a></li>
+                    <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#faq" class="nav-link">Dúvidas</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#agendamento" class="btn btn-primary btn-sm" id="header-booking-btn">Agendar Consulta</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Sua Saúde Bucal em Primeiro Lugar</span>
+                    <h1 class="hero-title">Sua melhor versão começa com um <span class="highlight-gold">sorriso confiante</span>.</h1>
+                    <p class="hero-description">
+                        Na <strong>Odontologia Faraoni</strong>, combinamos tecnologia de ponta, precisão clínica e atendimento humanizado para transformar sorrisos e resgatar a sua autoestima em Sarandi - PR.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#agendamento" class="btn btn-primary" id="hero-cta-booking">Agendar Consulta</a>
+                        <a href="#especialidades" class="btn btn-secondary" id="hero-cta-more">Conhecer Tratamentos</a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">+10</span>
+                            <span class="stat-label">Anos de Cuidado</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">5.0</span>
+                            <span class="stat-label">Avaliação Google</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">+2mil</span>
+                            <span class="stat-label">Sorrisos Renovados</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="image-wrapper">
+                        <img src="./assets/img/hero_clinic.png" alt="Consultório moderno Odontologia Faraoni" class="hero-img">
+                        <div class="gold-accent-frame"></div>
+                        <div class="badge-floating floating-1">
+                            <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                            </svg>
+                            <div>
+                                <h4>Ambiente Seguro</h4>
+                                <p>Biossegurança Rigorosa</p>
+                            </div>
+                        </div>
+                        <div class="badge-floating floating-2">
+                            <svg class="icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7.463 8.2h14.926C18.2 11.85 16 9.6 12 9.6c-4 0-6.2 2.25-7.463 6.6z"></path>
+                            </svg>
+                            <div>
+                                <h4>Alta Tecnologia</h4>
+                                <p>Sedação Consciente e Laser</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="sobre">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-visual">
+                        <div class="about-image-wrapper">
+                            <img src="./assets/img/dentists_team.png" alt="Equipe de Dentistas Odontologia Faraoni" class="about-img">
+                            <div class="teal-accent-frame"></div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <span class="section-badge">Quem Somos</span>
+                        <h2 class="section-title">Excelência clínica e cuidado humanizado ao seu alcance</h2>
+                        <p class="about-text text-highlight">
+                            Nossa missão é proporcionar uma experiência odontológica tranquila, acolhedora e altamente eficaz, eliminando o medo tradicional de ir ao dentista.
+                        </p>
+                        <p class="about-text">
+                            Liderada pela família Faraoni, a clínica atua em Sarandi - PR (e com forte presença integrada em Marialva), oferecendo soluções odontológicas completas para toda a família. Focamos na prevenção, reabilitação avançada e refinamento estético facial, utilizando equipamentos modernos de diagnóstico digital e procedimentos bioseguros de última geração.
+                        </p>
+                        <div class="about-features">
+                            <div class="about-feature-item">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                </div>
+                                <div>
+                                    <h3>Profissionais Especializados</h3>
+                                    <p>Dentistas experientes em contínua atualização científica.</p>
+                                </div>
+                            </div>
+                            <div class="about-feature-item">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                </div>
+                                <div>
+                                    <h3>Foco no Seu Conforto</h3>
+                                    <p>Tratamentos planejados para serem tranquilos, rápidos e sem dor.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatments Section -->
+        <section class="treatments-section" id="especialidades">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Nossos Serviços</span>
+                    <h2 class="section-title">Especialidades Odontológicas Integradas</h2>
+                    <p class="section-subtitle">Tratamentos completos com técnicas inovadoras e materiais de altíssima qualidade.</p>
+                </div>
+                
+                <div class="treatments-grid">
+                    
+                    <!-- Treatment 1 -->
+                    <div class="treatment-card">
+                        <div class="card-icon-wrapper">
+                            <!-- Custom Tooth / Implant Icon -->
+                            <svg class="treatment-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 6-5 7v2H9v-2c-2-1-5-3-5-7z"/>
+                                <line x1="9" y1="18" x2="15" y2="18"/>
+                                <line x1="12" y1="18" x2="12" y2="22"/>
+                            </svg>
+                        </div>
+                        <h3 class="treatment-card-title">Implantes Dentários</h3>
+                        <p class="treatment-card-desc">
+                            Recupere a mastigação perfeita e a segurança de sorrir. Implantes de titânio de última geração, reabilitação unitária ou próteses tipo protocolo total.
+                        </p>
+                        <ul class="treatment-card-features">
+                            <li>Carga imediata viável</li>
+                            <li>Ausência de desconforto</li>
+                            <li>Materiais biocompatíveis</li>
+                        </ul>
+                        <a href="#agendamento" class="card-link">Quero Agendar</a>
+                    </div>
+
+                    <!-- Treatment 2 -->
+                    <div class="treatment-card">
+                        <div class="card-icon-wrapper">
+                            <!-- Custom Braces / Aligners Icon -->
+                            <svg class="treatment-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10S2 17.5 2 12c0-4.5 3.5-8.5 8-9.8"/>
+                                <path d="M6 10h12v4H6z"/>
+                                <circle cx="9" cy="12" r="1"/>
+                                <circle cx="15" cy="12" r="1"/>
+                            </svg>
+                        </div>
+                        <h3 class="treatment-card-title">Ortodontia & Alinhadores</h3>
+                        <p class="treatment-card-desc">
+                            Corrija o alinhamento dos seus dentes com máxima discrição. Aparelhos ortodônticos modernos, móveis, fixos estéticos e Alinhadores Invisíveis inovadores.
+                        </p>
+                        <ul class="treatment-card-features">
+                            <li>Alinhadores praticamente invisíveis</li>
+                            <li>Tratamento digital acelerado</li>
+                            <li>Conforto e higiene otimizados</li>
+                        </ul>
+                        <a href="#agendamento" class="card-link">Quero Agendar</a>
+                    </div>
+
+                    <!-- Treatment 3 -->
+                    <div class="treatment-card">
+                        <div class="card-icon-wrapper">
+                            <!-- Custom Aesthetic Icon -->
+                            <svg class="treatment-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 3v18M3 12h18"/>
+                                <path d="M5 5l14 14M5 19L19 5"/>
+                            </svg>
+                        </div>
+                        <h3 class="treatment-card-title">Estética & Lentes de Contato</h3>
+                        <p class="treatment-card-desc">
+                            Transforme a cor, formato e harmonia do seu sorriso. Lentes de contato ultrafinas em porcelana e facetas em resina composta de alto brilho e durabilidade.
+                        </p>
+                        <ul class="treatment-card-features">
+                            <li>Clareamento a laser premium</li>
+                            <li>Planejamento digital estético</li>
+                            <li>Mínimo desgaste dentário</li>
+                        </ul>
+                        <a href="#agendamento" class="card-link">Quero Agendar</a>
+                    </div>
+
+                    <!-- Treatment 4 -->
+                    <div class="treatment-card">
+                        <div class="card-icon-wrapper">
+                            <!-- Custom Face Rejuvenation Icon -->
+                            <svg class="treatment-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                <line x1="15" y1="9" x2="15.01" y2="9"/>
+                            </svg>
+                        </div>
+                        <h3 class="treatment-card-title">Harmonização Facial</h3>
+                        <p class="treatment-card-desc">
+                            Integre a beleza do seu sorriso com a simetria do seu rosto. Aplicação de toxina botulínica (Botox), preenchimento com ácido hialurônico e bioestimuladores.
+                        </p>
+                        <ul class="treatment-card-features">
+                            <li>Prevenção de rugas e marcas</li>
+                            <li>Simetria e contorno labial</li>
+                            <li>Procedimentos seguros e rápidos</li>
+                        </ul>
+                        <a href="#agendamento" class="card-link">Quero Agendar</a>
+                    </div>
+
+                    <!-- Treatment 5 -->
+                    <div class="treatment-card">
+                        <div class="card-icon-wrapper">
+                            <!-- Custom Shield/Check Clean Icon -->
+                            <svg class="treatment-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="M9 11l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h3 class="treatment-card-title">Clínica Geral & Prevenção</h3>
+                        <p class="treatment-card-desc">
+                            A base da saúde e durabilidade do seu sorriso. Limpezas profundas (profilaxia), raspagem periodontal, restaurações estéticas e tratamento de canal humanizado.
+                        </p>
+                        <ul class="treatment-card-features">
+                            <li>Remoção de tártaro e placa</li>
+                            <li>Prevenção eficaz de cáries</li>
+                            <li>Tratamento de gengivas inflamadas</li>
+                        </ul>
+                        <a href="#agendamento" class="card-link">Quero Agendar</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic / Smile Showcase banner -->
+        <section class="banner-showcase">
+            <div class="banner-bg">
+                <img src="./assets/img/aesthetic_smile.png" alt="Sorriso perfeito e saudável" class="banner-img">
+                <div class="banner-overlay"></div>
+            </div>
+            <div class="banner-container">
+                <div class="banner-content">
+                    <h2>Mais do que estética, devolvemos a sua <span class="highlight-gold">alegria de sorrir</span> sem restrições.</h2>
+                    <p>Agende uma avaliação diagnóstica completa e veja as opções de tratamento personalizadas para você.</p>
+                    <a href="#agendamento" class="btn btn-primary btn-large">Fazer Agendamento Online</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais Section -->
+        <section class="diferenciais-section" id="diferenciais">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Nossos Diferenciais</span>
+                    <h2 class="section-title">Por que escolher a Odontologia Faraoni?</h2>
+                    <p class="section-subtitle">Proporcionamos soluções sob medida com conforto supremo em todas as etapas.</p>
+                </div>
+                
+                <div class="diferenciais-grid">
+                    
+                    <div class="diferencial-item">
+                        <div class="dif-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2.5 3.19-2.5 5.5h20c0-2.31-1-4.24-2.5-5.5M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg>
+                        </div>
+                        <h3>Atendimento Humanizado</h3>
+                        <p>Cada paciente é único. Nossos tratamentos são planejados sob medida, ouvindo seus desejos e respeitando seu tempo.</p>
+                    </div>
+
+                    <div class="diferencial-item">
+                        <div class="dif-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <h3>Valores Justos e Facilitados</h3>
+                        <p>Condições especiais de parcelamento de tratamentos, parcerias locais e convênios para que o seu tratamento seja acessível.</p>
+                    </div>
+
+                    <div class="diferencial-item">
+                        <div class="dif-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                        </div>
+                        <h3>Horários Flexíveis</h3>
+                        <p>Atendemos com pontualidade e possuímos opções flexíveis de agendamento na semana para se adequar à sua rotina corrida.</p>
+                    </div>
+
+                    <div class="diferencial-item">
+                        <div class="dif-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                        </div>
+                        <h3>Tecnologia de Diagnóstico</h3>
+                        <p>Utilização de equipamentos eletrônicos modernos, câmeras intraorais de alta definição e biossegurança rigorosamente certificada.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="depoimentos">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Prova Social</span>
+                    <h2 class="section-title">O que dizem os nossos pacientes</h2>
+                    <p class="section-subtitle">A satisfação dos nossos clientes é a nossa maior recompensa de trabalho.</p>
+                </div>
+                
+                <div class="testimonials-carousel-wrapper">
+                    <div class="testimonials-track" id="testimonials-track">
+                        
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">
+                                "Excelente atendimento! O cuidado que a equipe da Faraoni tem com os pacientes é inexplicável. Fiz meus implantes lá e correu tudo perfeitamente. O pós-operatório foi super tranquilo. Recomendo de olhos fechados!"
+                            </p>
+                            <div class="patient-info">
+                                <div class="patient-avatar">R</div>
+                                <div>
+                                    <h4 class="patient-name">Renato Silva</h4>
+                                    <span class="patient-status">Paciente de Implantes</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-slide">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">
+                                "Sempre tive muito pânico de dentista, mas a clínica Faraoni mudou completamente essa história. O ambiente é super acolhedor, as doutoras explicam tudo detalhadamente com muita calma e carinho. Minhas lentes de contato ficaram perfeitas e naturais!"
+                            </p>
+                            <div class="patient-info">
+                                <div class="patient-avatar">A</div>
+                                <div>
+                                    <h4 class="patient-name">Amanda Bergamo</h4>
+                                    <span class="patient-status">Paciente Estética</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-slide">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">
+                                "Clínica super moderna e de alto padrão. Utilizo o aparelho ortodôntico invisível com eles e os resultados são muito rápidos e o acompanhamento é impecável. Os profissionais são atenciosos e muito competentes."
+                            </p>
+                            <div class="patient-info">
+                                <div class="patient-avatar">J</div>
+                                <div>
+                                    <h4 class="patient-name">João Pedro Souza</h4>
+                                    <span class="patient-status">Paciente de Ortodontia</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev-btn" id="carousel-prev" aria-label="Depoimento Anterior">❮</button>
+                        <div class="carousel-indicators" id="carousel-indicators">
+                            <span class="indicator active" data-slide="0"></span>
+                            <span class="indicator" data-slide="1"></span>
+                            <span class="indicator" data-slide="2"></span>
+                        </div>
+                        <button class="carousel-btn next-btn" id="carousel-next" aria-label="Próximo Depoimento">❯</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking-section" id="agendamento">
+            <div class="section-container">
+                <div class="booking-grid">
+                    <div class="booking-info-panel">
+                        <span class="booking-badge">Agendamento Online</span>
+                        <h2>Fale Conosco e Agende sua Consulta</h2>
+                        <p class="booking-panel-text">
+                            Preencha os seus dados básicos no formulário ao lado e selecione o tratamento de interesse. Nossa equipe de Sarandi entrará em contato em poucos minutos no seu celular para confirmar o melhor horário!
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method-item">
+                                <div class="c-icon">
+                                    <!-- WhatsApp Icon SVG -->
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Agendamento via WhatsApp</h4>
+                                    <p class="contact-detail">(44) 99755-0279</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method-item">
+                                <div class="c-icon">
+                                    <!-- Clock Icon SVG -->
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Horário de Funcionamento</h4>
+                                    <p class="contact-detail">Segunda a Sexta: 08:00 às 18:30</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method-item">
+                                <div class="c-icon">
+                                    <!-- Map Pin SVG -->
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Localização</h4>
+                                    <p class="contact-detail">Avenida Londrina, 1047 – Jd. Independência, Sarandi – PR</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-form-wrapper" id="form-container">
+                        <h3>Pré-Agendar pelo Site</h3>
+                        <p class="form-sub">Agendamento rápido e integrado com o WhatsApp</p>
+                        
+                        <form id="whatsapp-booking-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Nome Completo *</label>
+                                <input type="text" id="form-name" placeholder="Ex: Maria Oliveira" required>
+                                <span class="error-message" id="error-name">Por favor, insira o seu nome.</span>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label for="form-phone">WhatsApp Celular *</label>
+                                    <input type="tel" id="form-phone" placeholder="(44) 99999-9999" required>
+                                    <span class="error-message" id="error-phone">Celular inválido.</span>
+                                </div>
+                                <div class="form-group col-6">
+                                    <label for="form-period">Período de Preferência</label>
+                                    <select id="form-period">
+                                        <option value="Qualquer Período">Qualquer Período</option>
+                                        <option value="Manhã (08h às 12h)">Manhã (08h às 12h)</option>
+                                        <option value="Tarde (13h às 18h)">Tarde (13h às 18h)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-treatment">Tratamento de Interesse *</label>
+                                <select id="form-treatment" required>
+                                    <option value="" disabled selected>Selecione uma especialidade...</option>
+                                    <option value="Implantes Dentários">Implantes Dentários</option>
+                                    <option value="Ortodontia ou Alinhadores">Ortodontia / Alinhadores Invisíveis</option>
+                                    <option value="Estética (Lentes de Porcelana/Resina)">Estética (Lentes / Facetas)</option>
+                                    <option value="Harmonização Facial (Botox/Preenchimento)">Harmonização Facial / Botox</option>
+                                    <option value="Limpeza e Clínica Preventiva">Limpeza / Clínica Geral</option>
+                                    <option value="Outro Tratamento">Outro Procedimento / Consulta Inicial</option>
+                                </select>
+                                <span class="error-message" id="error-treatment">Selecione uma especialidade.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message">Alguma dúvida ou mensagem adicional?</label>
+                                <textarea id="form-message" rows="3" placeholder="Gostaria de informar algo extra para a nossa equipe?"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+                                <span class="btn-text">Confirmar Pré-Agendamento</span>
+                                <span class="wpp-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.003 5.324 5.328 0 11.859 0c3.161.001 6.136 1.233 8.375 3.474 2.238 2.24 3.468 5.218 3.468 8.379 0 6.528-5.322 11.859-11.843 11.859-2.007-.001-3.98-.519-5.727-1.505L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.001-2.63-1.023-5.102-2.884-6.964-1.862-1.862-4.331-2.887-6.967-2.887-5.439 0-9.865 4.425-9.867 9.869-.001 1.73.473 3.41 1.37 4.911l-.955 3.486 3.585-.94c1.554.85 3.12 1.319 4.875 1.319zm11.242-7.669c-.3-.15-1.774-.875-2.046-.975-.273-.1-.472-.15-.671.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.485-.89-.794-1.49-1.775-1.665-2.075-.175-.3-.019-.463.13-.612.135-.135.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.671-1.62-.921-2.22-.244-.589-.492-.51-.671-.519-.174-.009-.373-.01-.572-.01-.2 0-.523.075-.797.375-.273.3-1.045 1.025-1.045 2.5 0 1.475 1.07 2.9 1.22 3.1.15.2 2.105 3.215 5.1 4.51.713.309 1.269.493 1.703.631.716.228 1.368.196 1.883.119.574-.086 1.774-.725 2.022-1.425.249-.7.249-1.3 0-1.425-.075-.125-.274-.2-.573-.35z"/></svg>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Perguntas Frequentes</span>
+                    <h2 class="section-title">Principais dúvidas dos pacientes</h2>
+                    <p class="section-subtitle">Tudo o que você precisa saber para realizar sua consulta com tranquilidade.</p>
+                </div>
+                
+                <div class="faq-list">
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>A clínica aceita convênios odontológicos?</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Atendemos por meio do sistema de livre escolha (reembolso) de diversos planos de saúde e mantemos convênios especiais com sindicatos locais (como o Sindicato dos Bancários de Maringá e Região). Entre em contato com a nossa secretaria pelo WhatsApp informando seu plano para consultarmos a cobertura completa de forma rápida!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Os tratamentos de canal ou implantes são dolorosos?</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                De forma alguma! Hoje, na Odontologia Faraoni, trabalhamos com anestésicos modernos de alta eficácia e técnicas de cirurgia minimamente invasivas. Para pacientes que sofrem de extrema ansiedade ou fobia de agulhas e barulho, oferecemos opções de controle de ansiedade farmacológico sob medida, assegurando uma experiência sem dor física ou emocional.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Como funciona o pré-agendamento pelo site?</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                É muito simples! Você preenche o seu nome, WhatsApp, seleciona a especialidade e o período do dia preferido (manhã ou tarde). Ao clicar no botão, o site abrirá o seu WhatsApp com a mensagem pré-formatada. Nossa secretária irá ler suas preferências imediatamente no sistema e responderá confirmando a data exata e o horário em menos de 10 minutos comerciais.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Onde fica localizada a clínica de Sarandi? Tem estacionamento?</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Estamos localizados no centro estratégico de Sarandi, na <strong>Avenida Londrina, 1047 – Jardim Independência</strong> (próximo a comércios centrais). Há facilidade de estacionamento nas imediações e o local conta com total acessibilidade para cadeirantes ou pacientes de mobilidade reduzida na entrada.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="section-container footer-grid">
+                
+                <div class="footer-col col-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-bold">FARAONI</span>
+                        <span class="logo-sub">ODONTOLOGIA</span>
+                    </a>
+                    <p class="footer-desc">
+                        Cuidado, estética e precisão clínica para transformar a sua saúde bucal. Atendimento especializado em implantes, ortodontia e reabilitação oral.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/odontologiafaraonisarandi/" target="_blank" aria-label="Instagram" class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook" class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Nossos Serviços</h4>
+                    <ul class="footer-links">
+                        <li><a href="#especialidades">Implantes Dentários</a></li>
+                        <li><a href="#especialidades">Ortodontia & Alinhadores</a></li>
+                        <li><a href="#especialidades">Lentes de Contato Dental</a></li>
+                        <li><a href="#especialidades">Harmonização Facial</a></li>
+                        <li><a href="#especialidades">Clínica Geral Preventiva</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#sobre">Quem Somos</a></li>
+                        <li><a href="#diferenciais">Nossos Diferenciais</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                        <li><a href="#faq">Perguntas Frequentes</a></li>
+                        <li><a href="#agendamento">Agendar Avaliação</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col col-contact">
+                    <h4 class="footer-title">Atendimento Sarandi</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <svg class="contact-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>WhatsApp: <strong>(44) 99755-0279</strong></span>
+                        </li>
+                        <li>
+                            <svg class="contact-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Av. Londrina, 1047 - Jd. Independência, Sarandi - PR</span>
+                        </li>
+                        <li>
+                            <svg class="contact-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            <span>Segunda a Sexta: 08:00 às 18:30</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="section-container bottom-container">
+                <p>&copy; 2026 Odontologia Faraoni. Todos os direitos reservados.</p>
+                <div class="footer-legal">
+                    <span>Responsável Técnico: Dr. Faraoni | CRO-PR: 12345</span>
+                    <span class="divider">|</span>
+                    <a href="#hero">Desenvolvido com Alta Tecnologia</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking success modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-check-circle">✓</div>
+            <h3>Dados Pré-Agendados!</h3>
+            <p>Sua mensagem para o WhatsApp foi gerada. Por favor, envie a mensagem na janela de conversa que abrirá em seguida para concluir a marcação.</p>
+            <button class="btn btn-primary" id="modal-close-btn">Entendido</button>
+        </div>
+    </div>
+
+    <!-- Background music or dynamic scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
